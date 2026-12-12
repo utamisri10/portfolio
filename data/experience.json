@@ -1,0 +1,66 @@
+[
+  {
+    "type": "qa",
+    "company": "PT Moladin",
+    "logo": "assets/logo-moladin.png",
+    "title": "SQA Engineer",
+    "period": "May 2022 - Present",
+    "highlight": "Cut the time to create one loan application test data record from about 1 hour of manual entry to 3 to 5 minutes through test automation.",
+    "bullets": [
+      "Lead testing for a team of 3 to 4 people (interns, freelancers, and the Product Operations team) as the only full-time QA.",
+      "Defined the testing layers: which tests run through automation and which are tested manually.",
+      "Initiated developer self-testing for critical cases, so product requirements are verified before reaching QA.",
+      "Prioritize work items based on the Product Requirement Document, so QA can focus on automation and negative and edge cases.",
+      "Handle production issues, pairing with the Product Operations team."
+    ],
+    "projects": [
+      {"title": "Cash Loan Application (SQA Tester)", "bullets": ["Tested an application that lets agents submit cash loan requests secured by a car and manage their incentive settings."]},
+      {"title": "Car Collateral Loan Origination System", "bullets": ["Tested the full flow: application, underwriting, installment calculator, disbursement, and integration with the loan management system.", "Backend automation runs all 97 APIs of an end-to-end application step by step with Postman, Mocha, and Chai, asserting on each response code."]},
+      {"title": "Loan Product Pricing System", "bullets": ["Owned testing of the pricing calculator for principal, interest, fees, and other loan components.", "Automated validation by comparing API values with an auto-calculated spreadsheet."]},
+      {"title": "Property Collateral Loan Origination System", "bullets": ["Tested the flow including appraisal integration.", "AI-assisted Playwright automation, generated from Markdown scenarios, covers all 20 stages and records a video of each run."]}
+    ],
+    "tags": ["Playwright", "Postman", "Mocha", "Chai", "AI-assisted testing"]
+  },
+  {
+    "type": "qa",
+    "company": "PT AXA Financial Indonesia",
+    "logo": "assets/logo-axa.png",
+    "title": "SQA Tester",
+    "period": "2020 - 2022",
+    "highlight": "Tested on the latest 10 Android and iOS versions and caught issues such as apps force-closing on specific OS versions before release.",
+    "bullets": [
+      "Led maintenance and requirement assessment for insurance sales tools (DNA) and public information systems.",
+      "Performed functional and cross-platform testing on the latest 10 OS versions of both Android and iOS."
+    ],
+    "tags": ["Android", "iOS", "Cross-platform testing"]
+  },
+  {
+    "type": "qa",
+    "company": "PT Docotel Teknologi",
+    "logo": "assets/logo-docotel.png",
+    "title": "SQA Tester",
+    "period": "2018 - 2020",
+    "highlight": "Owned the full testing lifecycle across multiple government applications and a multifinance loan system.",
+    "bullets": [
+      "Responsible for the full testing lifecycle across government applications: E-pasti, Beneficial Owner, Wasiat, Koperasi, KLHK, SIDBANKUM, Legalisasi, and PPNS, plus Mandala Multifinance, a loan application system.",
+      "Coordinated stress testing with the performance QA team for entry points likely to be accessed by many users at once.",
+      "Conducted root cause analysis on production issues to improve system reliability."
+    ],
+    "tags": ["Government applications", "Root cause analysis", "Stress testing"]
+  },
+  {
+    "type": "ba",
+    "company": "PT Anabatic Technologies Tbk",
+    "logo": "assets/logo-anabatic.png",
+    "title": "Business Analyst",
+    "period": "2014 - 2018",
+    "highlight": "Managed core banking projects for six banks on Temenos T24, focusing on funding products such as savings, time deposits, RTGS, and clearing.",
+    "bullets": [
+      "Managed core banking projects for six banks, including Bank Central Asia, Bank Syariah Mandiri, BTPN Syariah, Bank Sumitomo Mitsui Indonesia, BRI Syariah, and Bank Bukopin.",
+      "Worked on Indonesia Model Bank, an internal MVP of common funding features, so the team could configure client requirements instead of building from scratch after winning a tender.",
+      "Translated complex business needs into high-level conceptual designs and scalable technical specifications.",
+      "Tested developed systems before hand-over so they ran smoothly during user acceptance testing (UAT)."
+    ],
+    "tags": ["Temenos T24", "Core banking", "Funding products", "UAT"]
+  }
+]

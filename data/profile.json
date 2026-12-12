@@ -1,0 +1,27 @@
+{
+  "name": "Sri Utami",
+  "title": "Quality Assurance | Product Operations",
+  "badge": "12 years of experience",
+  "status": "Open to QA and Product Operations roles",
+  "summary": "Quality Assurance and Business Analysis professional with 12 years of experience in Banking, Multifinance, and Insurance, including 8 years in Software Quality Assurance and 4 years as a Business Analyst. Experienced in end-to-end testing of loan systems, API test automation (Postman, Mocha, Chai), AI-assisted front-end automation (Playwright), leading testing for interns and product operations, handling production issues, and prioritizing work items.",
+  "metrics": [
+    {"label": "Test data creation", "value": "1 h to 3-5 min", "note": "manual entry vs automation"},
+    {"label": "End-to-end API automation", "value": "97 APIs", "note": "in one loan flow"},
+    {"label": "Team led", "value": "3-4 people", "note": "interns, freelancers, product operations"},
+    {"label": "Experience", "value": "12 years", "note": "banking, multifinance, insurance"}
+  ],
+  "capabilities": [
+    {"area": "Automation", "title": "Test Automation", "text": "API automation with Postman, Mocha, and Chai, and AI-assisted front-end automation with Playwright."},
+    {"area": "Business Analysis", "title": "Requirement Engineering", "text": "Turning business needs into high-level designs and technical specifications for core banking projects."},
+    {"area": "Fintech and Banking", "title": "Temenos T24 and Loan Systems", "text": "Funding products on Temenos T24, plus car and property collateral loan origination systems."},
+    {"area": "Operations", "title": "Production Issues and Prioritization", "text": "Handling production issues with the Product Operations team and prioritizing work from the product requirements."}
+  ],
+  "contact": {
+    "location": "Bekasi, Indonesia",
+    "email": "sriutami.ibrahim@gmail.com",
+    "links": [
+      {"label": "LinkedIn", "url": "https://www.linkedin.com/in/sri-utami-a3210b109/"},
+      {"label": "GitHub", "url": "https://github.com/utamisri10"}
+    ]
+  }
+}

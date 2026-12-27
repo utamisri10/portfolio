@@ -1,0 +1,569 @@
+[
+  {
+    "id": "car-api-automation",
+    "type": "QA Automation",
+    "title": "Car Collateral Loan Flow: API Test Automation",
+    "company": "PT Moladin",
+    "role": "SQA Engineer",
+    "summary": "Backend automation that runs all 97 APIs of an end-to-end car collateral loan application step by step. API collections are built in Postman and run with Mocha and Chai, asserting on the response code of each API. The cURL requests and responses are gathered as test evidence.",
+    "tags": [
+      "Postman",
+      "Allure",
+      "Mocha",
+      "Chai",
+      "API testing"
+    ],
+    "flow": {
+      "title": "How It Worked",
+      "columns": [
+        {
+          "label": "Situation",
+          "tone": "warn",
+          "items": [
+            {
+              "icon": "users",
+              "title": "Multiple users",
+              "text": "Login and logout needed on every run"
+            },
+            {
+              "icon": "link",
+              "title": "Many services",
+              "text": "Integration across multiple services"
+            },
+            {
+              "icon": "clock",
+              "title": "Slow test data",
+              "text": "Providing data took a long time"
+            },
+            {
+              "icon": "alert",
+              "title": "Up to 1 week",
+              "text": "Manual regression was slow"
+            }
+          ]
+        },
+        {
+          "label": "Task & Action",
+          "tone": "act",
+          "items": [
+            {
+              "icon": "file",
+              "title": "One e2e collection",
+              "text": "Documented the flow and gathered the main-flow APIs"
+            },
+            {
+              "icon": "key",
+              "title": "Reused user token",
+              "text": "No repeated login and logout"
+            },
+            {
+              "icon": "play",
+              "title": "JavaScript run",
+              "text": "Mocha and Chai assert the backend response code"
+            },
+            {
+              "icon": "folder",
+              "title": "Saved logs",
+              "text": "Requests and responses stored on every run"
+            }
+          ]
+        },
+        {
+          "label": "Result",
+          "tone": "good",
+          "items": [
+            {
+              "icon": "clock",
+              "title": "3 minutes",
+              "text": "Full e2e run"
+            },
+            {
+              "icon": "check",
+              "title": "Allure reports",
+              "text": "Test cases, requests, and responses in one report"
+            },
+            {
+              "icon": "zap",
+              "title": "Pipeline-ready",
+              "text": "Can gate every deploy so issues surface early"
+            }
+          ]
+        }
+      ]
+    },
+    "spot": {
+      "value": "97 APIs",
+      "label": "run end to end in 3 minutes"
+    },
+    "category": "Test Automation"
+  },
+  {
+    "id": "pricing-validation",
+    "type": "QA Automation",
+    "title": "Loan Pricing Calculator Validation",
+    "company": "PT Moladin",
+    "role": "SQA Engineer",
+    "summary": "Automated checks for the Loan Product Pricing System calculator, which determines principal, interest, fees, and other loan components. API response values are compared with an auto-calculated spreadsheet, and a test passes only when the values match exactly.",
+    "tags": [
+      "API testing",
+      "Spreadsheet comparison"
+    ],
+    "spot": {
+      "value": "No more eyeballing",
+      "label": "API values auto-matched against the calculation spreadsheet"
+    },
+    "category": "Test Automation",
+    "flow": {
+      "title": "How It Worked",
+      "layout": "sheet",
+      "sample": {
+        "cols": [
+          "Parameter",
+          "Spreadsheet",
+          "API response",
+          "Match"
+        ],
+        "rows": [
+          "Installment",
+          "Configuration fee",
+          "Principal",
+          "Interest"
+        ]
+      },
+      "columns": [
+        {
+          "label": "Situation",
+          "tone": "warn",
+          "chip": "Manual",
+          "items": [
+            {
+              "text": "The product team sets up the calculator for a new product in a spreadsheet"
+            },
+            {
+              "text": "QA re-enters the inputs from the app into the spreadsheet by hand"
+            },
+            {
+              "text": "Amounts such as installment and configuration fees are compared between the app and the spreadsheet"
+            },
+            {
+              "text": "Copy-pasting the sheet again and again caused data mistakes and mismatched amounts"
+            }
+          ]
+        },
+        {
+          "label": "Task & Action",
+          "tone": "act",
+          "chip": "Automated",
+          "items": [
+            {
+              "text": "Put every product setup in one file, with the calculator chosen per product"
+            },
+            {
+              "text": "Convert the product spreadsheet into one multi-product file"
+            },
+            {
+              "text": "Build data-driven API assertions that sync Google Sheets into a locally cached dataset"
+            },
+            {
+              "text": "Save request logs to match the input parameters and responses as evidence"
+            }
+          ]
+        },
+        {
+          "label": "Result",
+          "tone": "good",
+          "chip": "Result",
+          "items": [
+            {
+              "text": "Fewer input parameter mistakes"
+            },
+            {
+              "text": "From about 5 minutes to a matter of seconds per test case"
+            },
+            {
+              "text": "All products are covered whenever one product changes, so regression is solid and other cases are not impacted"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "property-fe-automation",
+    "type": "QA Automation",
+    "title": "Property Collateral Loan Flow: AI-assisted Front-end Automation",
+    "company": "PT Moladin",
+    "role": "SQA Engineer",
+    "summary": "Test scenarios are written in Markdown (.md), one per stage, and AI generates Playwright test specs from them. The automation covers all 20 stages (forms) of the end-to-end application and records a video of every run.",
+    "highlights": [
+      "Backend automation runs alongside and asserts the response code of each API.",
+      "Video recordings of each run serve as test evidence."
+    ],
+    "tags": [
+      "Playwright",
+      "AI-assisted testing",
+      "Markdown"
+    ],
+    "spot": {
+      "value": "1 h to 3-5 min",
+      "label": "QA writes the Markdown, AI drafts the Playwright specs"
+    },
+    "category": "Test Automation",
+    "flow": {
+      "title": "How It Worked",
+      "layout": "pipeline",
+      "columns": [
+        {
+          "label": "Situation",
+          "items": [
+            {
+              "icon": "layers",
+              "text": "Backend automation already existed, front-end did not"
+            },
+            {
+              "icon": "star",
+              "text": "Wanted to cover UX and explore AI"
+            }
+          ]
+        },
+        {
+          "label": "Task & Action",
+          "items": [
+            {
+              "code": "agent.md",
+              "text": "Gets the payloads from the backend API"
+            },
+            {
+              "code": "recording",
+              "text": "Recording also provides the elements for each input"
+            },
+            {
+              "code": "test cases",
+              "text": "AI writes the test cases in .md"
+            },
+            {
+              "code": "spec",
+              "text": "AI creates the Playwright specs from the .md"
+            }
+          ]
+        },
+        {
+          "label": "Result",
+          "items": [
+            {
+              "icon": "check",
+              "text": "Front-end automation covered with Playwright"
+            },
+            {
+              "icon": "cog",
+              "text": "A UI orchestrator runs, edits the .md, and checks results without always using AI, saving tokens"
+            },
+            {
+              "icon": "play",
+              "text": "Video evidence kept after every run"
+            }
+          ]
+        }
+      ],
+      "compare": [
+        {
+          "label": "Manual UI input",
+          "value": "~1 hour",
+          "pct": 100,
+          "tone": "warn"
+        },
+        {
+          "label": "Automation",
+          "value": "3-5 min",
+          "pct": 8,
+          "tone": "good"
+        }
+      ]
+    }
+  },
+  {
+    "id": "slik-incident",
+    "category": "Incident Analysis",
+    "type": "Incident Analysis",
+    "title": "SLIK Trigger Every 10 Minutes: Production Issue Analysis",
+    "company": "PT Moladin",
+    "spot": {
+      "value": "Root cause found",
+      "label": "A failed Data Team API call behind the changing “Last updated” time"
+    },
+    "tags": [
+      "Root cause analysis",
+      "Production support",
+      "API integration",
+      "Scheduler"
+    ],
+    "incident": {
+      "issue": {
+        "title": "The Issue",
+        "text": "The call from the loan origination system to the Data Team API failed. Because of that, the 10-minute scheduler kept updating records that never received their finalResult. Users asked why the “Last updated” (“Terakhir diperbarui”) remark on a debtor’s data changed every 10 minutes.",
+        "label": "“Last updated” on the debtor’s data",
+        "ticks": [
+          "Run 1",
+          "Run 2",
+          "Run 3"
+        ]
+      },
+      "swim": {
+        "title": "Where It Broke",
+        "legend": "Red dashed line: the failing call from the LOS to the Data Team API. The last arrow: the LOS scheduler periodically pulls the finalResult from the Data Team API.",
+        "lanes": [
+          "Loan Origination System",
+          "Customer Underwriting Service",
+          "3rd Party",
+          "Data Team API"
+        ],
+        "nodes": [
+          {
+            "id": "n1",
+            "lane": 0,
+            "row": 0,
+            "text": "Trigger SLIK from the LOS"
+          },
+          {
+            "id": "n2",
+            "lane": 0,
+            "row": 1,
+            "text": "Create a SLIK ID for the identity being triggered"
+          },
+          {
+            "id": "n3",
+            "lane": 0,
+            "row": 2,
+            "text": "Send the ID to Customer Underwriting Service"
+          },
+          {
+            "id": "n4",
+            "lane": 1,
+            "row": 2,
+            "text": "Request to the 3rd party"
+          },
+          {
+            "id": "n5",
+            "lane": 2,
+            "row": 2,
+            "text": "Check the result and send the response to Customer Underwriting Service"
+          },
+          {
+            "id": "n6",
+            "lane": 1,
+            "row": 3,
+            "text": "Customer Underwriting Service receives the response from the 3rd party"
+          },
+          {
+            "id": "n7",
+            "lane": 0,
+            "row": 3,
+            "text": "A scheduler in the LOS checks Customer Underwriting Service for the response"
+          },
+          {
+            "id": "n8",
+            "lane": 0,
+            "row": 4,
+            "bad": true,
+            "text": "Once the response is available, the LOS hits the Data Team API for the final result"
+          },
+          {
+            "id": "n9",
+            "lane": 3,
+            "row": 4,
+            "text": "Map the response, get the finalResult, and send it to the LOS"
+          },
+          {
+            "id": "n10",
+            "lane": 0,
+            "row": 5,
+            "text": "A scheduler in the LOS periodically gets the finalResult from the Data Team API, saves it to the database, and shows it in the UI"
+          }
+        ],
+        "edges": [
+          {
+            "from": "n1",
+            "to": "n2"
+          },
+          {
+            "from": "n2",
+            "to": "n3"
+          },
+          {
+            "from": "n3",
+            "to": "n4"
+          },
+          {
+            "from": "n4",
+            "to": "n5"
+          },
+          {
+            "from": "n5",
+            "to": "n6"
+          },
+          {
+            "from": "n7",
+            "to": "n6"
+          },
+          {
+            "from": "n7",
+            "to": "n8"
+          },
+          {
+            "from": "n8",
+            "to": "n9",
+            "bad": true
+          },
+          {
+            "from": "n10",
+            "to": "n9"
+          }
+        ]
+      },
+      "actions": [
+        {
+          "title": "Fix the Data Team API call",
+          "text": "Fixed the failure. If the call still fails, an event with a payload is created so the Production Ops team can re-trigger it manually and fetch the finalResult."
+        },
+        {
+          "title": "Keep “Last updated” accurate",
+          "text": "The 10-minute scheduler keeps running, but records without a finalResult no longer update “Last updated”. Users are not confused, and Production Ops can see which action is needed."
+        }
+      ],
+      "result": {
+        "title": "Result",
+        "text": "No more user confusion. It was never a blocking issue, and the scheduler now only updates data that already has a finalResult."
+      }
+    }
+  },
+  {
+    "id": "sikm-covid",
+    "type": "Freelance Project",
+    "title": "COVID Website and SIKM",
+    "period": "2021",
+    "role": "Tester",
+    "summary": "Government project built during the COVID-19 pandemic to meet urgent public needs (SIKM: Public Non-Compliance Information System). Wrote and executed test cases to make sure the application could be used by people from all levels of society.",
+    "tags": [
+      "Test cases",
+      "Government"
+    ],
+    "spot": {
+      "value": "Desktop to mobile",
+      "label": "Manual cosmetic testing across many devices"
+    },
+    "category": "Freelance",
+    "company": "Freelance"
+  },
+  {
+    "id": "portfolio-site",
+    "type": "Independent Project",
+    "title": "Personal Portfolio Website",
+    "period": "2026",
+    "summary": "This portfolio, built with HTML, CSS, and JavaScript and hosted on GitHub Pages. Content lives in data files, so adding experience or projects does not require changing the code. Built together with Claude to explore practical uses of AI.",
+    "tags": [
+      "HTML",
+      "JavaScript",
+      "GitHub Pages",
+      "Claude"
+    ],
+    "links": [
+      {
+        "label": "View CV source on GitHub",
+        "url": "https://github.com/utamisri10/utamisri10.github.io"
+      },
+      {
+        "label": "View portfolio source on GitHub",
+        "url": "https://github.com/utamisri10/portfolio"
+      }
+    ],
+    "spot": {
+      "value": "PDF to web",
+      "label": "A CV HR can open anytime, no download"
+    },
+    "company": "Personal project",
+    "category": "Personal"
+  },
+  {
+    "id": "gwangju-thesis",
+    "writing": true,
+    "type": "Publication",
+    "title": "The Representation of Gwangju Uprising in Human Acts Novel",
+    "spot": {
+      "value": "Journal article",
+      "label": "ELITE, UIN Alauddin Makassar (2019)"
+    },
+    "tags": [
+      "Literary analysis",
+      "English"
+    ],
+    "links": [
+      {
+        "label": "Read the article",
+        "url": "https://journal.uin-alauddin.ac.id/index.php/elite/article/view/10802"
+      }
+    ],
+    "category": "Writing & Publications"
+  },
+  {
+    "id": "self-diri",
+    "writing": true,
+    "type": "Writing",
+    "title": "The Self/Diri: A Collection of Short Stories",
+    "spot": {
+      "value": "Published book",
+      "label": "Nulisbuku, Google Books, Amazon (2020)"
+    },
+    "tags": [
+      "Short stories",
+      "Book"
+    ],
+    "links": [
+      {
+        "label": "Google Play Books",
+        "url": "https://play.google.com/store/books/details/The_Self_Diri_A_Collection_of_Short_Stories?id=CQ2WDwAAQBAJ"
+      },
+      {
+        "label": "Amazon",
+        "url": "https://www.amazon.com/dp/1798891794"
+      }
+    ],
+    "category": "Writing & Publications"
+  },
+  {
+    "id": "hipwee-story",
+    "writing": true,
+    "type": "Writing",
+    "title": "Berharap Cemas dalam Keterlambatan",
+    "spot": {
+      "value": "Short story",
+      "label": "Published on Hipwee.com (2020)"
+    },
+    "tags": [
+      "Short story",
+      "Indonesian"
+    ],
+    "links": [
+      {
+        "label": "Read on Hipwee",
+        "url": "https://www.hipwee.com/narasi/telat-hipweecerpen/"
+      }
+    ],
+    "category": "Writing & Publications"
+  },
+  {
+    "id": "blood-story",
+    "writing": true,
+    "type": "Writing",
+    "title": "Blood",
+    "spot": {
+      "value": "Short story",
+      "label": "Intersastra community (2019)"
+    },
+    "tags": [
+      "Short story",
+      "English"
+    ],
+    "links": [],
+    "category": "Writing & Publications"
+  }
+]

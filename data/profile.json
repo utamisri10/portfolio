@@ -2,26 +2,82 @@
   "name": "Sri Utami",
   "title": "Quality Assurance | Product Operations",
   "badge": "12 years of experience",
-  "status": "Open to QA and Product Operations roles",
-  "summary": "Quality Assurance and Business Analysis professional with 12 years of experience in Banking, Multifinance, and Insurance, including 8 years in Software Quality Assurance and 4 years as a Business Analyst. Experienced in end-to-end testing of loan systems, API test automation (Postman, Mocha, Chai), AI-assisted front-end automation (Playwright), leading testing for interns and product operations, handling production issues, and prioritizing work items.",
+  "status": "Open to QA and Product roles",
+  "summary": "Quality Assurance and Business Analysis professional with 12 years of experience in Banking, Multifinance, and Insurance, including 8 years in Software Quality Assurance and 4 years as a Business Analyst. Experienced in end-to-end testing of loan systems, API test automation (Postman, Mocha, Chai), AI-assisted front-end automation (Playwright), leading testing for interns and product operations, handling production issues, and prioritizing work items. Open to QA and Product roles, remote or on-site, in any location.",
   "metrics": [
-    {"label": "Test data creation", "value": "1 h to 3-5 min", "note": "manual entry vs automation"},
-    {"label": "End-to-end API automation", "value": "97 APIs", "note": "in one loan flow"},
-    {"label": "Team led", "value": "3-4 people", "note": "interns, freelancers, product operations"},
-    {"label": "Experience", "value": "12 years", "note": "banking, multifinance, insurance"}
+    {
+      "label": "Test Data Creation",
+      "value": "1 Hour to 3-5 Minutes",
+      "note": "Manual Entry vs Automation",
+      "icon": "clock",
+      "tag": "Automation"
+    },
+    {
+      "label": "End-to-End API Automation",
+      "value": "97 APIs",
+      "note": "In One Loan Flow",
+      "icon": "zap",
+      "tag": "Postman"
+    },
+    {
+      "label": "Team Led",
+      "value": "3-4 People",
+      "note": "Interns, Freelancers, Product Operations",
+      "icon": "users",
+      "tag": "QA / Ops"
+    },
+    {
+      "label": "Experience",
+      "value": "12 Years",
+      "note": "Banking, Multifinance, Insurance",
+      "icon": "shield",
+      "tag": "BFSI"
+    }
   ],
   "capabilities": [
-    {"area": "Automation", "title": "Test Automation", "text": "API automation with Postman, Mocha, and Chai, and AI-assisted front-end automation with Playwright."},
-    {"area": "Business Analysis", "title": "Requirement Engineering", "text": "Turning business needs into high-level designs and technical specifications for core banking projects."},
-    {"area": "Fintech and Banking", "title": "Temenos T24 and Loan Systems", "text": "Funding products on Temenos T24, plus car and property collateral loan origination systems."},
-    {"area": "Operations", "title": "Production Issues and Prioritization", "text": "Handling production issues with the Product Operations team and prioritizing work from the product requirements."}
+    {
+      "area": "Automation",
+      "title": "Test Automation",
+      "text": "API automation with Postman, Mocha, and Chai, and AI-assisted front-end automation with Playwright.",
+      "icon": "zap"
+    },
+    {
+      "area": "Business Analysis",
+      "title": "Requirement Engineering",
+      "text": "Turning business needs into high-level designs and technical specifications for core banking projects.",
+      "icon": "bar"
+    },
+    {
+      "area": "Fintech and Banking",
+      "title": "Temenos T24 and Loan Systems",
+      "text": "Funding products on Temenos T24, plus car and property collateral loan origination systems.",
+      "icon": "card"
+    },
+    {
+      "area": "Operations",
+      "title": "Production Issues and Prioritization",
+      "text": "Handling production issues with the Product Operations team and prioritizing work from the product requirements.",
+      "icon": "cog"
+    }
   ],
   "contact": {
     "location": "Bekasi, Indonesia",
     "email": "sriutami.ibrahim@gmail.com",
     "links": [
-      {"label": "LinkedIn", "url": "https://www.linkedin.com/in/sri-utami-a3210b109/"},
-      {"label": "GitHub", "url": "https://github.com/utamisri10"}
-    ]
+      {
+        "label": "LinkedIn",
+        "url": "https://www.linkedin.com/in/sri-utami-a3210b109/"
+      },
+      {
+        "label": "GitHub",
+        "url": "https://github.com/utamisri10"
+      }
+    ],
+    "cv": {
+      "label": "Download CV (PDF)",
+      "url": "assets/cv.pdf",
+      "filename": "Sri_Utami_CV.pdf",
+      "note": "Latest version, ready for recruiters"
+    }
   }
 }

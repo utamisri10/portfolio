@@ -7,19 +7,66 @@
     "period": "May 2022 - Present",
     "highlight": "Cut the time to create one loan application test data record from about 1 hour of manual entry to 3 to 5 minutes through test automation.",
     "bullets": [
-      "Lead testing for a team of 3 to 4 people (interns, freelancers, and the Product Operations team) as the only full-time QA.",
-      "Defined the testing layers: which tests run through automation and which are tested manually.",
-      "Initiated developer self-testing for critical cases, so product requirements are verified before reaching QA.",
-      "Prioritize work items based on the Product Requirement Document, so QA can focus on automation and negative and edge cases.",
-      "Handle production issues, pairing with the Product Operations team."
+      "Introduced test automation that cut the time to create one loan application test data record from about 1 hour of manual data entry to 3 to 5 minutes of running the automation. Regression testing is faster, so the team can focus on new features while automation covers existing ones.",
+      "Lead testing for a team of 3 to 4 people (interns, freelancers, and the Product Operations team) as the only full-time QA in the company.",
+      "Defined the testing layers: which tests run through automation and which are tested manually by the team.",
+      "Initiated developer self-testing for critical cases, so product requirements are verified by engineers before reaching QA and testing is faster.",
+      "Prioritize work items based on the Product Requirement Document, so the happy flow reaches QA correctly and QA can focus on building automation and testing negative and edge cases.",
+      "Handle production issues, pairing with the Product Operations team whenever an issue occurs in production."
     ],
     "projects": [
-      {"title": "Cash Loan Application (SQA Tester)", "bullets": ["Tested an application that lets agents submit cash loan requests secured by a car and manage their incentive settings."]},
-      {"title": "Car Collateral Loan Origination System", "bullets": ["Tested the full flow: application, underwriting, installment calculator, disbursement, and integration with the loan management system.", "Backend automation runs all 97 APIs of an end-to-end application step by step with Postman, Mocha, and Chai, asserting on each response code."]},
-      {"title": "Loan Product Pricing System", "bullets": ["Owned testing of the pricing calculator for principal, interest, fees, and other loan components.", "Automated validation by comparing API values with an auto-calculated spreadsheet."]},
-      {"title": "Property Collateral Loan Origination System", "bullets": ["Tested the flow including appraisal integration.", "AI-assisted Playwright automation, generated from Markdown scenarios, covers all 20 stages and records a video of each run."]}
+      {
+        "title": "SQA Tester, Cash Loan Application",
+        "bullets": [
+          "Tested an application that lets agents submit cash loan requests secured by a car and manage their own incentive settings."
+        ]
+      },
+      {
+        "title": "SQA Engineer, Car Collateral (Loan Origination System)",
+        "bullets": [
+          "Tested the full car-collateral loan flow: application, underwriting, installment calculator, disbursement, and integration with the loan management system.",
+          "Introduced backend test automation that runs all 97 APIs of an end-to-end loan application step by step: built API collections in Postman and ran them with Mocha and Chai, asserting on the response code of each API.",
+          "Automation output includes the cURL requests and the responses received, which serve as test evidence."
+        ]
+      },
+      {
+        "title": "SQA Engineer, Loan Product Pricing System",
+        "bullets": [
+          "Owned testing of the pricing calculator that determines principal, interest, fees, and other loan components.",
+          "Automated the validation by comparing API response values against an auto-calculated spreadsheet; a test passes only when the values match exactly."
+        ]
+      },
+      {
+        "title": "SQA Engineer, Property Collateral (Loan Origination System)",
+        "bullets": [
+          "Tested the property-collateral loan flow: application, underwriting, appraisal integration, installment calculator, disbursement, and integration with the loan management system.",
+          "Designed backend API automation and added AI-assisted front-end automation: wrote test scenarios in Markdown (.md), had AI generate Playwright test specs from them, and ran the tests with video recordings of each run. The front-end automation covers all 20 stages (forms) of the end-to-end application process."
+        ]
+      }
     ],
-    "tags": ["Playwright", "Postman", "Mocha", "Chai", "AI-assisted testing"]
+    "tags": [
+      "Playwright",
+      "AI-assisted testing",
+      "Postman",
+      "Mocha",
+      "Chai",
+      "MySQL",
+      "MongoDB",
+      "Agile",
+      "Allure",
+      "TestRail",
+      "Jam",
+      "BrowserStack Bug Capture",
+      "JavaScript",
+      "TypeScript",
+      "Visual Studio Code",
+      "OpenCode",
+      "Obsidian",
+      "Antigravity",
+      "Bitbucket",
+      "Figma",
+      "Draw.io"
+    ]
   },
   {
     "type": "qa",
@@ -30,9 +77,17 @@
     "highlight": "Tested on the latest 10 Android and iOS versions and caught issues such as apps force-closing on specific OS versions before release.",
     "bullets": [
       "Led maintenance and requirement assessment for insurance sales tools (DNA) and public information systems.",
-      "Performed functional and cross-platform testing on the latest 10 OS versions of both Android and iOS."
+      "Performed functional and cross-platform testing on the latest 10 OS versions of both Android and iOS, catching issues before release such as apps force-closing on specific OS versions."
     ],
-    "tags": ["Android", "iOS", "Cross-platform testing"]
+    "tags": [
+      "Android",
+      "iOS",
+      "Swagger",
+      "Android Studio",
+      "Jira",
+      "SQL",
+      "Agile"
+    ]
   },
   {
     "type": "qa",
@@ -42,11 +97,17 @@
     "period": "2018 - 2020",
     "highlight": "Owned the full testing lifecycle across multiple government applications and a multifinance loan system.",
     "bullets": [
-      "Responsible for the full testing lifecycle across government applications: E-pasti, Beneficial Owner, Wasiat, Koperasi, KLHK, SIDBANKUM, Legalisasi, and PPNS, plus Mandala Multifinance, a loan application system.",
-      "Coordinated stress testing with the performance QA team for entry points likely to be accessed by many users at once.",
-      "Conducted root cause analysis on production issues to improve system reliability."
+      "Responsible for the full testing lifecycle across government applications: E-pasti, Beneficial Owner, Wasiat, Koperasi, KLHK (Ministry of Environment and Forestry), SIDBANKUM (Legal Aid Database Information System), Legalisasi, and PPNS (Civil Servant Investigators), as well as Mandala Multifinance, a loan application system.",
+      "Coordinated stress testing with the performance QA team for entry points likely to be accessed by many users at the same time.",
+      "Conducted root cause analysis on production issues to improve overall system reliability."
     ],
-    "tags": ["Government applications", "Root cause analysis", "Stress testing"]
+    "tags": [
+      "Stress testing",
+      "Postman",
+      "Notion",
+      "Trello",
+      "Agile"
+    ]
   },
   {
     "type": "ba",
@@ -56,11 +117,18 @@
     "period": "2014 - 2018",
     "highlight": "Managed core banking projects for six banks on Temenos T24, focusing on funding products such as savings, time deposits, RTGS, and clearing.",
     "bullets": [
-      "Managed core banking projects for six banks, including Bank Central Asia, Bank Syariah Mandiri, BTPN Syariah, Bank Sumitomo Mitsui Indonesia, BRI Syariah, and Bank Bukopin.",
-      "Worked on Indonesia Model Bank, an internal MVP of common funding features, so the team could configure client requirements instead of building from scratch after winning a tender.",
+      "Managed core banking projects for six banks, including Bank Central Asia, Bank Syariah Mandiri, BTPN Syariah, Bank Sumitomo Mitsui Indonesia, BRI Syariah, and Bank Bukopin, using Temenos T24 to configure and customize funding products such as savings, time deposits, RTGS, and clearing.",
+      "Worked on Indonesia Model Bank, an internal MVP of common funding features that could be offered to Indonesian banks, so that after winning a tender the team could configure client requirements instead of building from scratch.",
       "Translated complex business needs into high-level conceptual designs and scalable technical specifications.",
       "Tested developed systems before hand-over so they ran smoothly during user acceptance testing (UAT)."
     ],
-    "tags": ["Temenos T24", "Core banking", "Funding products", "UAT"]
+    "tags": [
+      "Temenos T24",
+      "Core banking",
+      "Funding products",
+      "SQL",
+      "Waterfall Methodologies",
+      "Draw.io"
+    ]
   }
 ]
